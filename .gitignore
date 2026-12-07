@@ -1,0 +1,17 @@
+# 永不提交：配置里有明文 token
+config.toml
+*.toml.bak*
+codex*.toml
+
+# 脚本运行产生的备份
+*.bak-*
+*.tmp-*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
