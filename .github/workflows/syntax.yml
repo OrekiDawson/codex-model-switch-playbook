@@ -12,7 +12,9 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
-      - name: Parse scripts without executing repair commands
+      - name: 校验用户级规则快照
+        run: python .governance/verify.py
+      - name: 解析脚本语法
         run: |
           python - <<'PY'
           import ast
